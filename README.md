@@ -62,7 +62,6 @@ Selected for a rigorous 10-week career prep fellowship for first-generation coll
 - CompTIA Security+ ce
 - CompTIA A+ ce
 - Google IT Support Professional Certificate
-- Dean’s List
 
 ---
 
@@ -76,7 +75,7 @@ Utica University
 ## 🔗 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/esalem2)
-- [Email](mailto:elhassnsalem@gmail.com)
+- Email: elhassnsalem@gmail.com
 - Phone: 917-870-0152
 
 ---
