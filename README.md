@@ -1,8 +1,15 @@
-# 👋 Hey there, I’m El-Hassn Salem!
+# 👋 Hey there, I’m ElHassn Salem!
 
-**Aspiring Cybersecurity Analyst | Blue Team Enthusiast | IT Support + Defensive Security**
+**IT Support Specialist | Tier 1/2 Help Desk & Desktop Support | CompTIA Security+ & A+**  
+New York, New York
 
-I'm currently interning as an IT Support Technician at **Fisher Brothers** in NYC while pursuing my **B.S. in Cybersecurity** at **Utica University**, specializing in **Digital Forensics & Incident Response**.
+---
+
+## About Me
+
+IT Support Specialist with 3 years of experience delivering Tier 1/2 help desk and desktop support in enterprise environments, including financial services. I support 400+ end users across Windows, Microsoft 365, and hybrid environments. Known for fast triage, clear documentation, and first-contact resolution.
+
+Open to onsite, hybrid, and remote roles.
 
 ---
 
@@ -10,39 +17,59 @@ I'm currently interning as an IT Support Technician at **Fisher Brothers** in NY
 
 | Project | Description | Status |
 |---------|-------------|--------|
-| **[FrancoToArabic](https://github.com/hassnsalem/FrancoToArabic)** | BetterDiscord plugin that converts Arabizi (Franco-Arabic) to proper Arabic using free AI models from OpenRouter. Features hover button, multi-model fallback, and reply support. | Active |
+| **[FrancoToArabic](https://github.com/hassnsalem/FrancoToArabic)** | BetterDiscord plugin that converts Arabizi (Franco-Arabic) to proper Arabic + English using free AI models. | Active |
 
 ---
 
-## 🛠️ Tools & Technologies
+## 💼 Experience
 
-**Operating Systems**  
-Windows 10/11 · Ubuntu · Kali Linux
+**Information Technology Consultant** — Evercore  
+*April 2026 – September 2026* · New York, NY  
+- Tier 1/2 help desk support for 400+ users in financial services  
+- Managed incidents in ServiceNow  
+- Active Directory administration, Windows imaging, remote support (BeyondTrust, RDP)
 
-**Security Tools**  
-Wireshark · Suricata · Splunk · Sysmon · Security Onion · pfSense
+**IT Field Engineer** — Barrister Global Services Network  
+*January 2026 – September 2026* · New York  
+- Break/fix field support, hardware installs, HPE server configuration  
+- Network troubleshooting and dispatch ticket management
 
-**Languages**  
-Python · Java · Bash · basic C++
+**Data Engineer Intern** — Fisher Brothers  
+*August 2025 – December 2025* · New York City  
+- Automated IT asset reconciliation using Python and Power Automate  
+- Integrated Datto, Sophos, Addigy, and Active Directory
 
-**Other**  
-Active Directory · VirtualBox · Git
+**Basta Fellow** — BASTA  
+*December 2024 – March 2026*  
+Selected for a rigorous 10-week career prep fellowship for first-generation college students.
+
+---
+
+## 🛠️ Skills
+
+**Ticketing & ITSM:** ServiceNow, Freshservice  
+**Identity & Access:** Active Directory/ADUC, Azure, Okta  
+**Endpoint Support:** Windows imaging (Acronis, Ivanti/LANDesk), hardware troubleshooting  
+**Productivity:** Microsoft 365, Exchange, Teams, Outlook  
+**Networking:** VPN (GlobalProtect), TCP/IP, cable testing  
+**Remote Support:** BeyondTrust Bomgar, RDP, Citrix  
+**Other:** Datto RMM, Python, Power Automate
 
 ---
 
 ## 📜 Certifications
 
-- CompTIA A+
-- CompTIA Security+
+- CompTIA Security+ ce
+- CompTIA A+ ce
 - Google IT Support Professional Certificate
+- Dean’s List
 
 ---
 
 ## 📚 Education
 
 **B.S. in Cybersecurity — Digital Forensics & Incident Response**  
-Utica University · Graduating December 2025  
-GPA: 3.5 · Dean’s List (Fall 2024)
+Utica University
 
 ---
 
@@ -50,8 +77,8 @@ GPA: 3.5 · Dean’s List (Fall 2024)
 
 - [LinkedIn](https://www.linkedin.com/in/esalem2)
 - [Email](mailto:elhassnsalem@gmail.com)
-- [Resume](#) *(ask me for a public link)*
+- Phone: 917-870-0152
 
 ---
 
-> “Defense is not just about reacting. It’s about readiness.”
+> Based in New York City — open to onsite, hybrid, and remote opportunities.
